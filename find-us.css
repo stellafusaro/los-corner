@@ -1,0 +1,38 @@
+body {
+  background: #fff;
+  color: #222;
+}
+
+.find-us section {
+  margin: 2.5rem 0;
+  line-height: 1.8;
+}
+
+.find-us h2 {
+  margin-bottom: 0.75rem;
+  font-family: "Julius Sans One", sans-serif;
+  font-size: 1rem;
+  font-weight: 400;
+  text-transform: uppercase;
+  letter-spacing: 0.25em;
+}
+
+.find-us a {
+  color: inherit;
+  text-underline-offset: 4px;
+}
+
+.find-us a:hover {
+  opacity: 0.5;
+}
+
+.find-us table {
+  margin: 0 auto;
+  border-collapse: collapse;
+  text-align: left;
+}
+
+.find-us th {
+  padding-right: 2rem;
+  font-weight: 400;
+}

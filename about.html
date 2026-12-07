@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>About | Lo's Corner</title>
+  <link href="https://fonts.googleapis.com/css2?family=Julius+Sans+One&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+  <link rel="stylesheet" href="about.css">
+</head>
+<body>
+  <header>
+    <nav class="navbar">
+      <a href="index.html">Home</a>
+      <div class="nav-right">
+        <a href="about.html">About</a>
+        <a href="collection.html">Collection</a>
+        <a href="find-us.html">Find Us</a>
+      </div>
+    </nav>
+  </header>
+
+  <main class="about">
+    <div class="lang-toggle">
+      <button type="button" data-lang="en" class="active">EN</button>
+      <span>/</span>
+      <button type="button" data-lang="vi">VI</button>
+    </div>
+
+    <section lang="en" data-text="en">
+      <h1>About</h1>
+      <p>Everything at Lo's Corner is handmade from natural linen and decorated with hand-embroidered patterns.</p>
+      <p>We make clothing for both men and women.</p>
+      <p>If something isn't in stock, we can make it for you.</p>
+    </section>
+
+    <section lang="vi" data-text="vi" hidden>
+      <h1>Giới thiệu</h1>
+      <p>Mọi sản phẩm tại Lo's Corner đều được làm thủ công từ vải lanh tự nhiên và trang trí bằng những họa tiết thêu tay.</p>
+      <p>Chúng tôi có thời trang cho cả nam và nữ.</p>
+      <p>Nếu món đồ bạn thích đã hết hàng, chúng tôi có thể may riêng cho bạn.</p>
+    </section>
+  </main>
+
+  <footer>Mock site, not the official store website.</footer>
+
+  <script>
+    const buttons = document.querySelectorAll(".lang-toggle button");
+    const texts = document.querySelectorAll("[data-text]");
+
+    function setLanguage(lang) {
+      texts.forEach((t) => (t.hidden = t.dataset.text !== lang));
+      buttons.forEach((b) => b.classList.toggle("active", b.dataset.lang === lang));
+      document.documentElement.lang = lang;
+      try { localStorage.setItem("lang", lang); } catch (e) {}
+    }
+
+    buttons.forEach((b) => b.addEventListener("click", () => setLanguage(b.dataset.lang)));
+
+    try {
+      const saved = localStorage.getItem("lang");
+      if (saved === "vi" || saved === "en") setLanguage(saved);
+    } catch (e) {}
+  </script>
+</body>
+</html>

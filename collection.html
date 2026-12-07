@@ -1,0 +1,91 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Collection | Lo's Corner</title>
+  <link href="https://fonts.googleapis.com/css2?family=Julius+Sans+One&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+  <link rel="stylesheet" href="collection.css">
+</head>
+<body>
+  <header>
+    <nav class="navbar">
+      <a href="index.html">Home</a>
+      <div class="nav-right">
+        <a href="about.html">About</a>
+        <a href="collection.html">Collection</a>
+        <a href="find-us.html">Find Us</a>
+      </div>
+    </nav>
+  </header>
+
+  <main id="collection">
+    <div class="shop">
+      <aside class="sidebar">
+        <button class="filter main-filter active" data-filter="all">All</button>
+
+        <div class="group">
+          <button class="filter main-filter" data-filter="mens">Mens</button>
+          <button class="filter" data-filter="mens tops">Tops</button>
+          <button class="filter" data-filter="mens bottoms">Bottoms</button>
+        </div>
+
+        <div class="group">
+          <button class="filter main-filter" data-filter="womens">Womens</button>
+          <button class="filter" data-filter="womens tops">Tops</button>
+          <button class="filter" data-filter="womens bottoms">Bottoms</button>
+          <button class="filter" data-filter="womens dresses">Dresses</button>
+        </div>
+      </aside>
+
+      <div class="grid">
+        <article class="product" id="mens-shirt" data-tags="mens tops">
+          <img src="images/mens-shirt.jpg" alt="Men's shirt">
+          <h2>Men's Shirt</h2>
+          <div class="buy-slot"></div>
+        </article>
+
+        <article class="product" id="womens-shirt" data-tags="womens tops">
+          <img src="images/womens-shirt.webp" alt="Women's shirt">
+          <h2>Women's Shirt</h2>
+          <div class="buy-slot"></div>
+        </article>
+
+        <article class="product" id="mens-pant" data-tags="mens bottoms">
+          <img src="images/mens-pant.jpg" alt="Men's pant">
+          <h2>Men's Pant</h2>
+          <div class="buy-slot"></div>
+        </article>
+
+        <article class="product" id="womens-pant" data-tags="womens bottoms">
+          <img src="images/womens-pant.png" alt="Women's pant">
+          <h2>Women's Pant</h2>
+          <div class="buy-slot"></div>
+        </article>
+
+        <article class="product" id="mens-short" data-tags="mens bottoms">
+          <img src="images/mens-short.webp" alt="Men's short">
+          <h2>Men's Short</h2>
+          <div class="buy-slot"></div>
+        </article>
+
+        <article class="product" id="womens-skirt" data-tags="womens bottoms">
+          <img src="images/womens-skirt.jpg" alt="Women's skirt">
+          <h2>Women's Skirt</h2>
+          <div class="buy-slot"></div>
+        </article>
+
+        <article class="product" id="womens-dress" data-tags="womens dresses">
+          <img src="images/womens-dress.jpg" alt="Women's dress">
+          <h2>Women's Dress</h2>
+          <div class="buy-slot"></div>
+        </article>
+      </div>
+    </div>
+  </main>
+
+  <footer>Mock site, not the official store website.</footer>
+  <script src="script.js"></script>
+</body>
+</html>

@@ -1,0 +1,135 @@
+body {
+  background: #fff;
+  color: #222;
+}
+
+.shop {
+  display: flex;
+  align-items: flex-start;
+  gap: 3rem;
+  text-align: left;
+}
+
+.sidebar {
+  width: 160px;
+  flex-shrink: 0;
+}
+
+.group {
+  margin-top: 2rem;
+}
+
+.filter {
+  display: block;
+  background: none;
+  border: none;
+  padding: 0.4rem 0;
+  cursor: pointer;
+  color: #222;
+  font-family: "Julius Sans One", sans-serif;
+  font-size: 0.8rem;
+  text-transform: uppercase;
+  letter-spacing: 0.2em;
+}
+
+.main-filter {
+  font-size: 1.3rem;
+}
+
+.filter:hover {
+  opacity: 0.5;
+}
+
+.filter.active {
+  text-decoration: underline;
+  text-underline-offset: 6px;
+}
+
+.shop .grid {
+  flex: 1;
+}
+
+@media (max-width: 600px) {
+  .shop {
+    flex-direction: column;
+    gap: 2rem;
+  }
+
+  .shop .grid {
+    width: 100%;
+    flex: none;
+  }
+}
+
+/* Same-size product images */
+.shop .grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(220px, 1fr));
+  gap: 2rem;
+}
+
+.shop .product img {
+  display: block;
+  width: 100%;
+  height: auto;
+  aspect-ratio: 4 / 5;
+  object-fit: cover;
+}
+
+.shop .product h2 {
+  margin-top: 0.75rem;
+  font-family: "Julius Sans One", sans-serif;
+  font-size: 0.9rem;
+  font-weight: 400;
+  text-transform: uppercase;
+  letter-spacing: 0.2em;
+  text-align: center;
+}
+
+/* Larger view */
+.opener {
+  display: block;
+  width: 100%;
+  padding: 0;
+  border: none;
+  background: none;
+  cursor: zoom-in;
+}
+
+.viewer {
+  margin: auto;
+  max-width: 92vw;
+  max-height: 92vh;
+  padding: 3rem 1.5rem 1.5rem;
+  border: none;
+  background: #fff;
+  text-align: center;
+}
+
+.viewer::backdrop {
+  background: rgba(0, 0, 0, 0.6);
+}
+
+.viewer img {
+  display: block;
+  margin: 0 auto;
+  max-width: 100%;
+  max-height: 75vh;
+}
+
+.viewer p {
+  margin-top: 1rem;
+  font-family: "Julius Sans One", sans-serif;
+  text-transform: uppercase;
+  letter-spacing: 0.2em;
+}
+
+.viewer-close {
+  position: absolute;
+  top: 0.5rem;
+  right: 0.9rem;
+  border: none;
+  background: none;
+  font-size: 1.8rem;
+  cursor: pointer;
+}
